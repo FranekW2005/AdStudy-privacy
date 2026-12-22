@@ -1,6 +1,6 @@
 # AdStudy – polityka prywatności / privacy policy
 
-Ostatnia aktualizacja / Last updated: 2026-12-19
+Ostatnia aktualizacja / Last updated: 2026-12-22
 
 ## Polski
 AdStudy to rodzina aplikacji badawczych, stworzonych na potrzeby pracy inżynierskiej o ruchu sieciowym generowanym przez biblioteki reklamowe. Każda aplikacja używa jednej biblioteki reklamowej. Aplikacje nie mają kont użytkowników i same nie zbierają ani nie przechowują danych osobowych.
@@ -8,8 +8,12 @@ AdStudy to rodzina aplikacji badawczych, stworzonych na potrzeby pracy inżynier
 Biblioteki reklamowe w poszczególnych aplikacjach:
 - AdStudy A: Google AdMob (Google Mobile Ads SDK). Polityka prywatności Google: https://policies.google.com/privacy
 - AdStudy B: Unity Ads. Polityka prywatności Unity: https://unity.com/legal/game-player-and-app-user-privacy-policy
+- AdStudy C: AppLovin MAX (AppLovin SDK). Polityka prywatności AppLovin: https://www.applovin.com/privacy/
+- AdStudy D: Meta Audience Network. Polityka prywatności Meta: https://www.facebook.com/privacy/policy/
 
-Biblioteki reklamowe mogą automatycznie zbierać dane techniczne potrzebne do wyświetlania reklam, ich pomiaru i zapobiegania nadużyciom, m.in. adres IP (na jego podstawie może być szacowana przybliżona lokalizacja), reklamowy identyfikator urządzenia, inne identyfikatory urządzenia, dane o interakcjach z reklamami i o użyciu aplikacji oraz dane diagnostyczne. W zależności od ustawień biblioteki mogą to być także informacje związane z zakupami w aplikacjach. Dane te są przetwarzane przez dostawców bibliotek zgodnie z ich politykami prywatności. Autor aplikacji nie ma dostępu do tych danych.
+Biblioteki reklamowe mogą automatycznie zbierać dane techniczne potrzebne do wyświetlania reklam, ich pomiaru i zapobiegania nadużyciom, m.in. adres IP (na jego podstawie może być szacowana przybliżona lokalizacja), reklamowy identyfikator urządzenia, inne identyfikatory urządzenia, dane o urządzeniu (model, wersja systemu, rozmiar ekranu), dane o interakcjach z reklamami (wyświetlenia, kliknięcia) i o użyciu aplikacji oraz dane diagnostyczne. W zależności od ustawień biblioteki mogą to być także informacje związane z zakupami w aplikacjach. Dane te są przetwarzane przez dostawców bibliotek zgodnie z ich politykami prywatności. Dostawcy bibliotek mogą udostępniać te dane swoim partnerom reklamowym. Autor aplikacji nie ma dostępu do tych danych.
+
+Reklamowy identyfikator urządzenia możesz zresetować lub usunąć w ustawieniach Androida (Ustawienia → Google → Reklamy). Prośby o dostęp do danych lub ich usunięcie kieruj do dostawców bibliotek, korzystając z ich polityk prywatności powyżej. Aplikacje nie są przeznaczone dla dzieci i są skierowane do osób pełnoletnich.
 
 Kontakt: franxwieczorek@gmail.com
 
@@ -19,7 +23,11 @@ AdStudy is a family of research apps made for a bachelor's thesis on network tra
 Advertising libraries used in each app:
 - AdStudy A: Google AdMob (Google Mobile Ads SDK). Google privacy policy: https://policies.google.com/privacy
 - AdStudy B: Unity Ads. Unity privacy policy: https://unity.com/legal/game-player-and-app-user-privacy-policy
+- AdStudy C: AppLovin MAX (AppLovin SDK). AppLovin privacy policy: https://www.applovin.com/privacy/
+- AdStudy D: Meta Audience Network. Meta privacy policy: https://www.facebook.com/privacy/policy/
 
-The advertising libraries may automatically collect technical data needed to serve and measure ads and to prevent fraud, including the IP address (from which an approximate location may be estimated), the advertising ID, other device identifiers, data about ad interactions and app usage, and diagnostic data. Depending on settings, they may also collect information related to in-app purchases. This data is processed by the library providers under their own privacy policies. The app author does not have access to this data.
+The advertising libraries may automatically collect technical data needed to serve and measure ads and to prevent fraud, including the IP address (from which an approximate location may be estimated), the advertising ID, other device identifiers, device information (model, OS version, screen size), data about ad interactions (impressions, clicks) and app usage, and diagnostic data. Depending on settings, they may also collect information related to in-app purchases. This data is processed by the library providers under their own privacy policies. The library providers may share this data with their advertising partners. The app author does not have access to this data.
+
+You can reset or delete the advertising ID in Android settings (Settings → Google → Ads). Requests for access to or deletion of data should be sent to the library providers, using their privacy policies linked above. The apps are not intended for children and are directed at adults.
 
 Contact: franxwieczorek@gmail.com
